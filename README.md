@@ -62,7 +62,7 @@ Outros projetos: [NotaME](https://github.com/JonasaAugusto/NotaME) · [FabulaCoo
 | Período | Cargo · Empresa |
 | :-- | :-- |
 | mai/2026 – atual | **Estagiário em Desenvolvimento e Automação** · F5 Tecnologia |
-| jun/2026 – atual | **Fundador e Engenheiro de Software** · Augustus AI Solutions (remoto) |
+| jun/2026 – atual | **Engenheiro de Software** · Augustus AI Solutions (empresa em estruturação, remoto) |
 | set–nov/2025 | **Estagiário de Automação de Processos e Suporte RPA** · NeuroDev |
 | ago–set/2025 | **Desenvolvedor Júnior de Automação de Processos com IA** · BNECT |
 
