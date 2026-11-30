@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Jonas Augusto, engenheiro de software: backend Python, apps C#/.NET, automação e IA. Juiz de Fora, MG, remoto">
+  <img src="assets/banner-light.png" alt="Jonas Augusto, engenheiro de software: backend Python, apps C#/.NET, automação e IA em Python. Juiz de Fora, MG, remoto">
 </picture>
 
 <div align="center">
