@@ -1,31 +1,43 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Jonas Augusto, fundador da Augustus AI Solutions. Agentes de IA, Automação e Web B2B">
+  <img src="assets/banner-light.png" alt="Jonas Augusto, engenheiro de software: backend Python, apps C#/.NET, automação e IA">
 </picture>
 
 <div align="center">
 
-**Fundador da Augustus AI Solutions · Agentes de IA, Automação e Web B2B**
+**Engenheiro de Software · Backend Python, Apps C#/.NET, Automação & IA**
 
-[Portfólio](https://jonasaaugusto.github.io) · [LinkedIn](https://www.linkedin.com/in/jonasaaugusto) · [Currículo (PDF)](https://jonasaaugusto.github.io/JonasAugusto_cv_m.pdf) · [E-mail](mailto:jonasaugustoprofissional@gmail.com) · Augustus AI Solutions
+### [Ver o portfólio completo → jonasaaugusto.github.io](https://jonasaaugusto.github.io)
+
+[Portfólio](https://jonasaaugusto.github.io) · [Portfolio (EN)](https://jonasaaugusto.github.io/en/) · [Currículo (PDF)](https://jonasaaugusto.github.io/JonasAugusto_cv_m.pdf) · [LinkedIn](https://www.linkedin.com/in/jonasaaugusto) · [E-mail](mailto:jonasaugustoprofissional@gmail.com)
 
 </div>
 
 ## Sobre
 
-Sou fundador da **Augustus AI Solutions**, onde atuo como CEO e desenvolvedor principal desde jun/2026, de forma remota. A empresa constrói agentes de IA, automações e soluções web para negócios (B2B).
-Tenho pouco mais de 1 ano de experiência profissional em estágio e freelancer, e hoje entrego bots de atendimento e vendas no WhatsApp e as ferramentas internas que os sustentam.
-Engenharia de Software na Estácio (CR 9,3, formatura em dez/2026) · inglês C1.
+Engenheiro de software, formação em dez/2026. Construo e opero APIs, automações e integrações de IA **em produção**, com backend em Python e apps em C#/.NET.
+Hoje: estágio em desenvolvimento e automação na **F5 Tecnologia** e, em paralelo, a **Augustus AI Solutions**, negócio meu de agentes de IA e sistemas web B2B.
 
-## Projetos
+## Resultados
 
-| Projeto | O que faz e decisão central | Stack |
+| | Resultado | Onde |
 | :-- | :-- | :-- |
-| **AugustusApp** (repositório privado) · v1.4.1 | App desktop interno que roda a **Clara transcritora** local (WhisperX large-v3 + pyannote + resumo por LLM no Ollama) com **custo de API zero**; numa GPU de 8 GB, o `GpuLease` garante um dono por vez da VRAM. A aba **Bots** opera os robôs de WhatsApp numa VPS por túnel SSH e `bots-api` (sino de avisos, toggles, vários números por bot em slots), e há aba **Gastos** e terminal da VM com eco preditivo. | `C#` `.NET 10` `MAUI` `Python` `WhisperX` `Ollama` `SSH.NET` |
-| **Conector WhatsApp** (repositório privado) | Núcleo independente em Baileys, exposto por HTTP/WS, que conecta e desconecta cada bot por QR Code. Decisão: construir o conector próprio em vez de usar o OpenClaw, que gera rastro de automação para a Meta. | `Python` `FastAPI` `Baileys` |
-| **Robô de atendimento da Raízes & Escamas** (cliente) | Vendas por WhatsApp para uma loja de aquarismo: RAG com 430 entradas, cadastro em lote pelo grupo do dono (texto, áudio e foto), guarda de quantidades no orçamento, PIX e pós-venda com triagem. A **autoedição de configuração** pelo WhatsApp usa lista branca de campos e confirmação, então o modelo nunca altera preço, PIX ou segurança. Roda como serviço na VPS. | `TypeScript` `Baileys` `DeepSeek` `RAG` `systemd` |
-| [**IAprovale**](https://augustusai.com.br/iaprovaleapi/) (repositório privado) | Buscador de concursos com IA: traduz a busca em linguagem natural via DeepSeek e consulta a fonte oficial por MCP. Em 24/10/2026 a API saiu do Render para a VPS atrás do Caddy, com HTTPS Let's Encrypt automático, sem cold start e com o banco no backup. | `Python` `FastAPI` `DeepSeek` `MCP` `Caddy` |
-| **Infraestrutura** | VPS isolada por usuário Linux (um por projeto, sem shell), cada robô como serviço `systemd`, API dos bots só em loopback e backup diário com restic para o Backblaze B2. Segurança: redação de segredos nos logs e varredura com gitleaks. Decisão: bancos internos na VPS, sem Supabase, para tudo entrar no backup. | `Linux` `systemd` `restic` `Backblaze B2` `gitleaks` |
+| ⚡ | **73,7 s → 0,08 s** na primeira chamada do painel CRM (medido em produção, 15/10/2026) | F5 Tecnologia |
+| 📈 | **43% → ~89%** dos cadastros viram proposta, por tentativa | F5 Tecnologia |
+| 🧪 | **44 → 99/100** na nota de juízes LLM, em rodadas de 100 conversas adversariais | Agente de pós-venda, F5 |
+| ✅ | **595 testes** na CI em Linux, macOS e Windows, publicado no PyPI (v1.5.1) | AI Agents Orchestrator |
+
+Cada número tem a medição e o contexto no [portfólio](https://jonasaaugusto.github.io).
+
+## Em destaque
+
+| Projeto | O que é | Stack | Links |
+| :-- | :-- | :-- | :-- |
+| **IAprovale** | Buscador de concursos públicos e vagas, em produção: busca em linguagem natural por formação e estado, alertas de prazo e área de Carreira. Cerca de 200 testes e 614/614 verificações de acessibilidade. | `Python` `FastAPI` `PostgreSQL` | [Estudo de caso](https://jonasaaugusto.github.io/casos/iaprovale/) · [Site](https://augustusai.com.br/iaprovale/) · [Docs](https://github.com/JonasaAugusto/iaprovaledocs) |
+| **AI Agents Orchestrator** | Open source: reveza o trabalho entre Claude Code e Codex CLI quando um bate o limite de uso, com fila em SQLite que retoma de onde parou. | `Python` `SQLite` `pytest` | [Estudo de caso](https://jonasaaugusto.github.io/casos/orquestrador/) · [GitHub](https://github.com/JonasaAugusto/ai-agents-orchestrator) · [PyPI](https://pypi.org/project/ai-agents-orchestrator/) |
+| **F5 Tecnologia** | Três frentes de agentes de WhatsApp: venda de TV por assinatura, desconto na conta de luz e pós-venda. Máquina de estados determinística, guardrails em código, robôs de portal e painel de operação. | `Python` `FastAPI` `TypeScript` | [Estudo de caso](https://jonasaaugusto.github.io/casos/f5/) |
+
+Outros projetos: [NotaME](https://github.com/JonasaAugusto/NotaME) · [FabulaCoop](https://github.com/JonasaAugusto/FabulaCoop) · Raízes & Escamas (agente de vendas no WhatsApp para cliente real, detalhado no portfólio).
 
 ## Stack
 
@@ -41,35 +53,29 @@ Engenharia de Software na Estácio (CR 9,3, formatura em dez/2026) · inglês C1
   <img src="assets/langs-light.svg" alt="Linguagens mais usadas nos meus repositórios, públicos e privados: Python 40,8%, TypeScript 22,3%, C# 21,9%, JavaScript 7,1%, HTML 3,9% e outras 4,0%">
 </picture>
 
-<sub>Soma dos bytes de código dos meus repositórios, públicos e privados.</sub>
-
-<sub>Meu foco em backend é **Python e C#**. O TypeScript vem do robô de WhatsApp da Raízes & Escamas, em produção com cliente real: a biblioteca de WhatsApp (Baileys) só existe em Node. Nos agentes novos, o núcleo é Python e só a ponte com o WhatsApp fica em TypeScript.</sub>
+<sub>Soma dos bytes de código dos meus repositórios, públicos e privados. Foco em backend: **Python e C#**; o TypeScript vem da ponte com o WhatsApp (Baileys só existe em Node).</sub>
 
 ## Experiência
 
 | Período | Cargo · Empresa |
 | :-- | :-- |
-| jun/2026 – atual | **Fundador, CEO e Desenvolvedor Principal** · Augustus AI Solutions (remoto). Agentes de IA, Automação, Web B2B, App e Web App. |
-| mai/2026 – atual | **Estagiário em Desenvolvimento e Automação** · F5 Tecnologia (presencial). Agentes de IA, Web, DevOps. |
+| mai/2026 – atual | **Estagiário em Desenvolvimento e Automação** · F5 Tecnologia |
+| jun/2026 – atual | **Fundador e Engenheiro de Software** · Augustus AI Solutions (remoto) |
 | set–nov/2025 | **Estagiário de Automação de Processos e Suporte RPA** · NeuroDev |
 | ago–set/2025 | **Desenvolvedor Júnior de Automação de Processos com IA** · BNECT |
 
 ## Formação
 
 - **Engenharia de Software** · Universidade Estácio de Sá · 2023 – dez/2026 · CR 9,3
-- **Técnico em Desenvolvimento de Software** · SENAI Juiz de Fora · concluído em 2023 · CR 8,0
-
-## Atualmente
-
-- Evoluindo o AugustusApp e os bots de WhatsApp em produção na VPS.
-- Mantendo o IAprovale (agora na VPS) e o Conector WhatsApp.
+- **Técnico em Desenvolvimento de Software** · SENAI Juiz de Fora · 2023 · CR 8,0
+- Inglês C1
 
 ---
 
 <div align="center">
 
-Juiz de Fora, MG · [jonasaugustoprofissional@gmail.com](mailto:jonasaugustoprofissional@gmail.com)
+Juiz de Fora, MG · Remoto · **[jonasaaugusto.github.io](https://jonasaaugusto.github.io)**
 
-*Founder of Augustus AI Solutions, building AI agents, automation and B2B web. Portfolio and case study in English at [jonasaaugusto.github.io](https://jonasaaugusto.github.io).*
+*Software engineer: Python backend, C#/.NET apps, automation and AI in production. Portfolio and case studies in English at [jonasaaugusto.github.io/en](https://jonasaaugusto.github.io/en/).*
 
 </div>
