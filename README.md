@@ -24,8 +24,8 @@ Hoje: estágio em desenvolvimento e automação na **F5 Tecnologia** e, em paral
 | :-- | :-- | :-- |
 | ⚡ | **73,7 s → 0,08 s** na primeira chamada do painel CRM (medido em produção, 15/10/2026) | F5 Tecnologia |
 | 📈 | **43% → 93%** dos cadastros viram proposta, por tentativa (410 de 443 em novembro; 95% na última semana) | F5 Tecnologia |
-| 🛒 | **51 vendas instaladas em 4 semanas** pelo chatbot (13/10 a 10/11, antes de a operadora endurecer o crivo): mediana de 1 por dia e ~10 por semana | F5 Tecnologia |
-| 💰 | **Ticket médio de R$ 138/mês** na mensalidade cheia (pós-desconto), **~R$ 7 mil/mês** de receita recorrente e **6,2%** dos leads convertidos | F5 Tecnologia |
+| 🛒 | **112 vendas em pouco mais de um mês** pelo chatbot (14/10 a 21/11), 86 já instaladas: mediana de 2 por dia e 18 por semana | F5 Tecnologia |
+| 💰 | **Ticket médio de R$ 134/mês** na mensalidade cheia (pós-desconto), **~R$ 15 mil/mês** de receita recorrente e **5,7%** dos leads convertidos | F5 Tecnologia |
 | 🧪 | **44 → 99/100** na nota de juízes LLM, em rodadas de 100 conversas adversariais | Agente de pós-venda, F5 |
 | ✅ | **595 testes** na CI em Linux, macOS e Windows, publicado no PyPI (v1.5.1) | AI Agents Orchestrator |
 
